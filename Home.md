@@ -10,7 +10,7 @@ Inclined towards using React-Native with Redux for developing IOS and Android Ap
 - Redux will be managing the APP state, will be synced with firebase
 
 ###Cons
-We are new to React / React Native.
+New to React / React Native.
 
 ###References
 - [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
