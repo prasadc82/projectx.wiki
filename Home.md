@@ -1,6 +1,6 @@
 #UI Technology
 
-Inclined towards using React-Native with Redux for developing IOS and Android Apps.
+Using React-Native with Redux for developing IOS and Android Apps.
 
 ###Pros
 - Can write Javascript code to build the App, which we are comfortable at.
