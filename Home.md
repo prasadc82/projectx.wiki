@@ -30,7 +30,7 @@ We can directly connect to Firebase from the react-native for pushing the UI sta
 References;
 
 - [Beginners guide to react Native](https://firebase.googleblog.com/2016/01/the-beginners-guide-to-react-native-and_84.html)
-- [Firebase React Native Sample](https://github.com/davideast/firebase-react-native-sample
+- [Firebase React Native Sample](https://github.com/davideast/firebase-react-native-sample)
 - [React Native Redux Groceries](https://github.com/bruz/react-native-redux-groceries)
 
 
