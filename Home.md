@@ -3,18 +3,18 @@
 Inclined towards using React-Native with Redux for developing IOS and Android Apps.
 
 ###Pros
-Can write Javascript code to build the App, which we are comfortable at.
-Can share most of the code b/w the platforms
-Will give performance of Native platform
-Learning curve for React Native is short
-Redux will be managing the APP state, will be synced with firebase
+- Can write Javascript code to build the App, which we are comfortable at.
+- Can share most of the code b/w the platforms
+- Will give performance of Native platform
+- Learning curve for React Native is short
+- Redux will be managing the APP state, will be synced with firebase
 
 ###Cons
-We are new to React / React Native. Will be learning curve  and the code delivered on first iteration may not greatest quality.
+We are new to React / React Native.
 
 ###References
 - [Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
-- [React native](https://medium.com/@jonlebensold/getting-started-with-react-native-redux-2b01408c0053#.97xdq1o2v)
+- [React native vidoes](https://medium.com/@jonlebensold/getting-started-with-react-native-redux-2b01408c0053#.97xdq1o2v)
 - [Peckish](https://github.com/jlebensold/peckish)
 - [react-native-navigator-experimental](https://medium.com/@dabit3/first-look-react-native-navigator-experimental-9a7cf39a615b#.h3ebs7te3)
 
